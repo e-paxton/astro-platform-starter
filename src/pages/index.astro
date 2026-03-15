@@ -1,19 +1,283 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Markdown from '../components/Markdown.astro';
-
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
-
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
-`;
 ---
 
-<Layout title="Welcome to Astro.">
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
+<Layout title="Renee Paxton | Celebrant Melbourne">
+    <!-- Navigation -->
+    <nav id="nav" class="fixed top-0 left-0 right-0 z-50 bg-[#393939]/95 backdrop-blur-sm transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#home" class="text-white font-[Berkshire_Swash] text-xl no-underline hover:opacity-100">Renée Paxton</a>
+            <button id="menu-toggle" class="md:hidden text-white text-2xl cursor-pointer bg-transparent border-none" aria-label="Toggle menu">
+                &#9776;
+            </button>
+            <ul id="nav-links" class="hidden md:flex gap-8 list-none m-0 p-0">
+                <li><a href="#home" class="text-white no-underline hover:text-[#fec512] transition-colors text-sm uppercase tracking-widest">Home</a></li>
+                <li><a href="#our-story" class="text-white no-underline hover:text-[#fec512] transition-colors text-sm uppercase tracking-widest">Our Story</a></li>
+                <li><a href="#about" class="text-white no-underline hover:text-[#fec512] transition-colors text-sm uppercase tracking-widest">About</a></li>
+                <li><a href="#details" class="text-white no-underline hover:text-[#fec512] transition-colors text-sm uppercase tracking-widest">Details</a></li>
+                <li><a href="#contact" class="text-white no-underline hover:text-[#fec512] transition-colors text-sm uppercase tracking-widest">RSVP</a></li>
+            </ul>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#393939] px-6 pb-4">
+            <ul class="flex flex-col gap-4 list-none m-0 p-0">
+                <li><a href="#home" class="text-white no-underline hover:text-[#fec512] transition-colors text-sm uppercase tracking-widest">Home</a></li>
+                <li><a href="#our-story" class="text-white no-underline hover:text-[#fec512] transition-colors text-sm uppercase tracking-widest">Our Story</a></li>
+                <li><a href="#about" class="text-white no-underline hover:text-[#fec512] transition-colors text-sm uppercase tracking-widest">About</a></li>
+                <li><a href="#details" class="text-white no-underline hover:text-[#fec512] transition-colors text-sm uppercase tracking-widest">Details</a></li>
+                <li><a href="#contact" class="text-white no-underline hover:text-[#fec512] transition-colors text-sm uppercase tracking-widest">RSVP</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center bg-[#393939] overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-[#050015]/60 via-[#393939]/40 to-[#393939]"></div>
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-10 w-32 h-32 border border-white/20 rounded-full"></div>
+            <div class="absolute bottom-32 right-20 w-48 h-48 border border-white/10 rounded-full"></div>
+            <div class="absolute top-1/3 right-1/4 w-24 h-24 border border-white/15 rounded-full"></div>
+        </div>
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+            <h1 class="text-white text-4xl sm:text-5xl md:text-7xl leading-tight mb-6">
+                Weddings. MC.<br />Funerals. Anything.
+            </h1>
+            <div class="w-24 h-0.5 bg-[#fec512] mx-auto mb-8"></div>
+            <p class="text-white/80 text-lg sm:text-xl md:text-2xl font-light italic tracking-wide font-[Berkshire_Swash]">
+                love. laughter. happily ever after.
+            </p>
+            <div class="mt-12">
+                <a href="#our-story" class="inline-block border-2 border-white text-white no-underline px-8 py-3 uppercase tracking-widest text-sm hover:bg-white hover:text-[#393939] transition-all duration-300">
+                    Discover More
+                </a>
+            </div>
+        </div>
+        <!-- Decorative scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section id="our-story" class="py-20 md:py-32 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-[#393939] text-3xl sm:text-4xl md:text-5xl mb-4">Let's get you married!</h2>
+            <div class="w-16 h-0.5 bg-[#fec512] mx-auto mb-12"></div>
+            <p class="text-[#545454] text-lg md:text-xl leading-relaxed mb-8 font-light italic max-w-2xl mx-auto">
+                I'll handle the tricky parts, you just turn up and be adorable. Ok?
+            </p>
+            <h3 class="text-[#393939] text-xl md:text-2xl font-[Berkshire_Swash] mb-10">What I will do for you...</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto text-left">
+                <div class="flex items-start gap-4 p-6 bg-[#f9f6f1] rounded-lg">
+                    <div class="flex-shrink-0 w-10 h-10 bg-[#fec512] rounded-full flex items-center justify-center text-[#393939] font-bold">1</div>
+                    <div>
+                        <h4 class="text-[#393939] text-lg font-bold mb-2 font-sans">Get to know you</h4>
+                        <p class="text-[#545454] text-base font-light">Let's hang out and get to know each other. The best ceremonies come from real connection.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-6 bg-[#f9f6f1] rounded-lg">
+                    <div class="flex-shrink-0 w-10 h-10 bg-[#fec512] rounded-full flex items-center justify-center text-[#393939] font-bold">2</div>
+                    <div>
+                        <h4 class="text-[#393939] text-lg font-bold mb-2 font-sans">Plan & write your ceremony</h4>
+                        <p class="text-[#545454] text-base font-light">A bespoke ceremony that is all about you — your story, your way.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-6 bg-[#f9f6f1] rounded-lg">
+                    <div class="flex-shrink-0 w-10 h-10 bg-[#fec512] rounded-full flex items-center justify-center text-[#393939] font-bold">3</div>
+                    <div>
+                        <h4 class="text-[#393939] text-lg font-bold mb-2 font-sans">Deliver your ceremony</h4>
+                        <p class="text-[#545454] text-base font-light">A gorgeous ceremony on your big day — heartfelt, personal, and unforgettable.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-6 bg-[#f9f6f1] rounded-lg">
+                    <div class="flex-shrink-0 w-10 h-10 bg-[#fec512] rounded-full flex items-center justify-center text-[#393939] font-bold">4</div>
+                    <div>
+                        <h4 class="text-[#393939] text-lg font-bold mb-2 font-sans">Lodge the paperwork</h4>
+                        <p class="text-[#545454] text-base font-light">Lock it all in and make it legal! Signed, sealed, delivered.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-20 md:py-32 bg-[#393939]">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-white text-3xl sm:text-4xl md:text-5xl mb-4">About me</h2>
+                <div class="w-16 h-0.5 bg-[#fec512] mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <div class="aspect-[3/4] bg-[#545454] rounded-lg overflow-hidden flex items-center justify-center">
+                        <div class="text-center p-8">
+                            <div class="w-32 h-32 mx-auto mb-6 rounded-full bg-[#fec512]/20 flex items-center justify-center">
+                                <span class="text-6xl font-[Berkshire_Swash] text-[#fec512]">R</span>
+                            </div>
+                            <p class="text-white/60 text-sm italic">Renée Paxton</p>
+                            <p class="text-white/40 text-xs mt-1">Melbourne Celebrant</p>
+                        </div>
+                    </div>
+                    <div class="absolute -bottom-4 -right-4 w-full h-full border-2 border-[#fec512]/30 rounded-lg -z-10"></div>
+                </div>
+                <div class="text-white">
+                    <p class="text-lg md:text-xl leading-relaxed mb-6 font-light">
+                        I'm Renée — a Melbourne-based celebrant, media teacher, storyteller, and public speaker.
+                    </p>
+                    <p class="text-white/80 leading-relaxed mb-6">
+                        I'm bubbly, fun, and proudly a bit weird. I believe every love story deserves to be told authentically, with heart and with humour.
+                    </p>
+                    <p class="text-white/80 leading-relaxed mb-6">
+                        Whether it's a wedding, a funeral, or something in between — I'm here to celebrate the people and moments that matter most.
+                    </p>
+                    <div class="flex flex-wrap gap-3 mt-8">
+                        <span class="px-4 py-2 bg-white/10 rounded-full text-sm text-white/90">LGBTQIA+ Ally</span>
+                        <span class="px-4 py-2 bg-white/10 rounded-full text-sm text-white/90">Storyteller</span>
+                        <span class="px-4 py-2 bg-white/10 rounded-full text-sm text-white/90">Public Speaker</span>
+                        <span class="px-4 py-2 bg-white/10 rounded-full text-sm text-white/90">Cinema Lover</span>
+                        <span class="px-4 py-2 bg-white/10 rounded-full text-sm text-white/90">Music Fan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Details / Pricing Section -->
+    <section id="details" class="py-20 md:py-32 bg-[#f9f6f1]">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-[#393939] text-3xl sm:text-4xl md:text-5xl mb-4">
+                    You're engaged! Congrats!
+                </h2>
+                <p class="text-[#545454] text-lg md:text-xl font-light mt-4">Want to make it super official?</p>
+                <div class="w-16 h-0.5 bg-[#fec512] mx-auto mt-6"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Package 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden flex flex-col hover:shadow-xl transition-shadow duration-300 hover:-translate-y-1 transform">
+                    <div class="bg-[#393939] p-8 text-center">
+                        <h3 class="text-white text-xl md:text-2xl mb-2 font-[Berkshire_Swash]">Wham bam<br />thank you ma'am!</h3>
+                        <div class="text-[#fec512] text-4xl font-bold mt-4 font-sans">$600</div>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col">
+                        <p class="text-[#393939] font-bold text-lg mb-3">Just the legals — a quickie!</p>
+                        <p class="text-[#545454] leading-relaxed flex-grow">
+                            Short, sweet and completely official. A brief ceremony at your chosen location, covering all the essential legal requirements. Your vows. The legal words. Signed, sealed, delivered. Married!
+                        </p>
+                        <div class="mt-6 pt-6 border-t border-gray-100">
+                            <a href="#contact" class="block text-center bg-[#393939] text-white no-underline py-3 rounded-lg hover:bg-[#2a2a2a] transition-colors">
+                                Get in Touch
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Package 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden flex flex-col ring-2 ring-[#fec512] hover:shadow-xl transition-shadow duration-300 hover:-translate-y-1 transform relative">
+                    <div class="absolute top-0 left-0 right-0 bg-[#fec512] text-[#393939] text-center py-1 text-xs font-bold uppercase tracking-widest">Most Popular</div>
+                    <div class="bg-[#050015] p-8 text-center pt-10">
+                        <h3 class="text-white text-xl md:text-2xl mb-2 font-[Berkshire_Swash]">Whole lotta<br />love story!</h3>
+                        <div class="text-[#fec512] text-4xl font-bold mt-4 font-sans">$1100</div>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col">
+                        <p class="text-[#393939] font-bold text-lg mb-3">Legals + Love Story</p>
+                        <p class="text-[#545454] leading-relaxed flex-grow">
+                            All the legal bits… plus the good stuff. A fully personalised ceremony at your chosen location, including your beautifully told love story and anything else you want! Personal vows? A cheeky ritual? Your dog as ring bearer? If it matters to you, I'll make it happen. Completely customised. Totally bespoke. Big love!
+                        </p>
+                        <div class="mt-6 pt-6 border-t border-gray-100">
+                            <a href="#contact" class="block text-center bg-[#fec512] text-[#393939] no-underline py-3 rounded-lg font-bold hover:bg-[#e5b110] transition-colors">
+                                Get in Touch
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Package 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden flex flex-col hover:shadow-xl transition-shadow duration-300 hover:-translate-y-1 transform">
+                    <div class="bg-[#393939] p-8 text-center">
+                        <h3 class="text-white text-xl md:text-2xl mb-2 font-[Berkshire_Swash]">The whole<br />shebang!</h3>
+                        <div class="text-[#fec512] text-4xl font-bold mt-4 font-sans">$1500</div>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col">
+                        <p class="text-[#393939] font-bold text-lg mb-3">Legals + Love Story + MC</p>
+                        <p class="text-[#545454] leading-relaxed flex-grow">
+                            Everything in Legals + Love Story… plus me on the mic to keep the party rolling! I'll MC your reception or function, make the announcements, introduce speeches and keep things moving so you can relax, celebrate and hit the dance floor.
+                        </p>
+                        <div class="mt-6 pt-6 border-t border-gray-100">
+                            <a href="#contact" class="block text-center bg-[#393939] text-white no-underline py-3 rounded-lg hover:bg-[#2a2a2a] transition-colors">
+                                Get in Touch
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / RSVP Section -->
+    <section id="contact" class="py-20 md:py-32 bg-[#050015]">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h2 class="text-white text-3xl sm:text-4xl md:text-5xl mb-4">Let's Connect</h2>
+            <div class="w-16 h-0.5 bg-[#fec512] mx-auto mb-12"></div>
+            <p class="text-white/80 text-lg mb-12 font-light">
+                Ready to chat about your big day? I'd love to hear from you.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-lg mx-auto">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/reneepaxton_celebrant" target="_blank" rel="noopener noreferrer" class="group flex flex-col items-center gap-4 p-8 bg-white/5 rounded-xl no-underline hover:bg-white/10 transition-all duration-300">
+                    <div class="w-16 h-16 bg-[#fec512]/20 rounded-full flex items-center justify-center group-hover:bg-[#fec512]/30 transition-colors">
+                        <svg class="w-8 h-8 text-[#fec512]" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-[#fec512] text-xs uppercase tracking-widest mb-1">Socials</p>
+                        <p class="text-white text-sm">@reneepaxton_celebrant</p>
+                    </div>
+                </a>
+                <!-- Email -->
+                <a href="mailto:reneepaxton_celebrant@outlook.com" class="group flex flex-col items-center gap-4 p-8 bg-white/5 rounded-xl no-underline hover:bg-white/10 transition-all duration-300">
+                    <div class="w-16 h-16 bg-[#fec512]/20 rounded-full flex items-center justify-center group-hover:bg-[#fec512]/30 transition-colors">
+                        <svg class="w-8 h-8 text-[#fec512]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-[#fec512] text-xs uppercase tracking-widest mb-1">Email</p>
+                        <p class="text-white text-sm">reneepaxton_celebrant@outlook.com</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#393939] py-12">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p class="text-white/80 font-[Berkshire_Swash] text-xl mb-4 italic">
+                love. laughter. happily ever after.
+            </p>
+            <div class="w-12 h-0.5 bg-[#fec512] mx-auto mb-4"></div>
+            <p class="text-white/50 text-sm">
+                Copyright 2026 &bull; All Rights Reserved
+            </p>
+        </div>
+    </footer>
+
+    <!-- Mobile menu toggle script -->
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle?.addEventListener('click', () => {
+            mobileMenu?.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu?.classList.add('hidden');
+            });
+        });
+    </script>
 </Layout>
